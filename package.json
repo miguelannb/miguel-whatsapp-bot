@@ -1,0 +1,12 @@
+{
+  "name": "miguel-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
